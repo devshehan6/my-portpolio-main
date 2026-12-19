@@ -1,0 +1,271 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://devshehan6.github.io/my-portpolio/data/portfolio.schema.json",
+  "title": "DevShehan Portfolio Database Schema",
+  "description": "Single-source-of-truth schema that drives every section, card, link, filter, modal, and theme accent of the portfolio interface.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "meta",
+    "brand",
+    "hero",
+    "about",
+    "projectsSection",
+    "skillsSection",
+    "experienceSection",
+    "educationSection",
+    "certificationsSection",
+    "contactSection",
+    "cvVersions",
+    "footer"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "string" },
+    "lastUpdated": { "type": "string" },
+    "meta": {
+      "type": "object",
+      "required": ["title", "description", "author"],
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "keywords": { "type": "string" },
+        "author": { "type": "string" },
+        "siteUrl": { "type": "string" },
+        "ogImage": { "type": "string" },
+        "favicon": { "type": "string" },
+        "language": { "type": "string" }
+      }
+    },
+    "theme": {
+      "type": "object",
+      "properties": {
+        "bg": { "type": "string" },
+        "surface": { "type": "string" },
+        "accentCyan": { "type": "string" },
+        "accentBlue": { "type": "string" },
+        "accentViolet": { "type": "string" },
+        "accentEmerald": { "type": "string" },
+        "enableParticles": { "type": "boolean" },
+        "enableCustomCursor": { "type": "boolean" }
+      }
+    },
+    "brand": {
+      "type": "object",
+      "required": ["name", "subtitle"],
+      "properties": {
+        "name": { "type": "string" },
+        "subtitle": { "type": "string" },
+        "logo": { "type": "string" },
+        "logoAlt": { "type": "string" }
+      }
+    },
+    "navigation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label", "href"],
+        "properties": {
+          "label": { "type": "string" },
+          "href": { "type": "string" },
+          "sectionKey": { "type": "string" }
+        }
+      }
+    },
+    "hero": {
+      "type": "object",
+      "required": ["greeting", "name", "roles", "summary"],
+      "properties": {
+        "badge": { "type": "string" },
+        "badgeActive": { "type": "boolean" },
+        "greeting": { "type": "string" },
+        "name": { "type": "string" },
+        "roles": { "type": "array", "items": { "type": "string" } },
+        "summary": { "type": "string" },
+        "primaryCta": { "$ref": "#/$defs/cta" },
+        "secondaryCta": { "$ref": "#/$defs/cta" },
+        "showCvButton": { "type": "boolean" },
+        "cvButtonLabel": { "type": "string" },
+        "socials": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["label", "url", "icon"],
+            "properties": {
+              "label": { "type": "string" },
+              "url": { "type": "string" },
+              "icon": { "type": "string" },
+              "external": { "type": "boolean" }
+            }
+          }
+        },
+        "terminal": {
+          "type": "object",
+          "properties": {
+            "host": { "type": "string" },
+            "comment": { "type": "string" },
+            "objectName": { "type": "string" },
+            "fields": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["key", "value", "type"],
+                "properties": {
+                  "key": { "type": "string" },
+                  "value": {},
+                  "type": { "type": "string", "enum": ["string", "array"] },
+                  "tone": { "type": "string" }
+                }
+              }
+            },
+            "prompt": { "type": "string" },
+            "typingPhrases": { "type": "array", "items": { "type": "string" } },
+            "tags": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "about": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "eyebrow": { "type": "string" },
+        "title": { "type": "string" },
+        "headline": { "type": "string" },
+        "paragraphs": { "type": "array", "items": { "type": "string" } },
+        "specializationsLabel": { "type": "string" },
+        "specializations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["label", "icon"],
+            "properties": {
+              "label": { "type": "string" },
+              "icon": { "type": "string" },
+              "tone": { "type": "string" }
+            }
+          }
+        },
+        "highlights": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["metric", "title", "subtitle"],
+            "properties": {
+              "metric": { "type": "string" },
+              "title": { "type": "string" },
+              "subtitle": { "type": "string" },
+              "tone": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "projectsSection": {
+      "type": "object",
+      "required": ["title", "items"],
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "eyebrow": { "type": "string" },
+        "title": { "type": "string" },
+        "subtitle": { "type": "string" },
+        "enableSearch": { "type": "boolean" },
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "label"],
+            "properties": {
+              "id": { "type": "string" },
+              "label": { "type": "string" }
+            }
+          }
+        },
+        "items": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/project" }
+        }
+      }
+    },
+    "skillsSection": { "type": "object" },
+    "experienceSection": { "type": "object" },
+    "educationSection": { "type": "object" },
+    "certificationsSection": { "type": "object" },
+    "beyondSoftwareSection": { "type": "object" },
+    "githubSection": { "type": "object" },
+    "softSkillsSection": { "type": "object" },
+    "creativeSection": { "type": "object" },
+    "contactSection": { "type": "object" },
+    "cvVersions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "date", "file"],
+        "properties": {
+          "title": { "type": "string" },
+          "date": { "type": "string" },
+          "file": { "type": "string" },
+          "sizeLabel": { "type": "string" },
+          "recommended": { "type": "boolean" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "footer": { "type": "object" }
+  },
+  "$defs": {
+    "cta": {
+      "type": "object",
+      "required": ["label", "href"],
+      "properties": {
+        "label": { "type": "string" },
+        "href": { "type": "string" },
+        "icon": { "type": "string" }
+      }
+    },
+    "project": {
+      "type": "object",
+      "required": ["id", "title", "category", "summary", "image"],
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "subtitle": { "type": "string" },
+        "category": { "type": "string" },
+        "featured": { "type": "boolean" },
+        "status": { "type": "string" },
+        "statusTone": { "type": "string", "enum": ["emerald", "cyan", "blue", "violet", "amber", "slate"] },
+        "year": { "type": "string" },
+        "image": { "type": "string" },
+        "imageAlt": { "type": "string" },
+        "summary": { "type": "string" },
+        "description": { "type": "string" },
+        "highlights": { "type": "array", "items": { "type": "string" } },
+        "metrics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["label", "value"],
+            "properties": {
+              "label": { "type": "string" },
+              "value": { "type": "string" }
+            }
+          }
+        },
+        "tech": { "type": "array", "items": { "type": "string" } },
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["label", "url", "variant"],
+            "properties": {
+              "label": { "type": "string" },
+              "url": { "type": "string" },
+              "icon": { "type": "string" },
+              "variant": { "type": "string", "enum": ["primary", "secondary"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

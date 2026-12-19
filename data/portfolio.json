@@ -1,0 +1,756 @@
+{
+  "$schema": "./portfolio.schema.json",
+  "schemaVersion": "2.0.0",
+  "lastUpdated": "2026-12-19",
+  "meta": {
+    "title": "Shehan Rajapaksha | Developer, IoT & Creative Technologist",
+    "description": "Personal portfolio of Shehan Rajapaksha — Full Stack Developer, Embedded Systems & IoT Engineer, Compiler Builder, and Creative Technologist based in Kegalle, Sri Lanka.",
+    "keywords": "Shehan Rajapaksha, DevShehan, Software Engineer, Full Stack Developer, ESP32, IoT, Arduino, NodeLang, KiCad, Vue.js, ASP.NET, Sri Lanka, Portfolio",
+    "author": "Shehan Rajapaksha",
+    "siteUrl": "https://devshehan6.github.io/my-portpolio/",
+    "ogImage": "images/placeholder.png",
+    "favicon": "images/profile/icon.jpg",
+    "language": "en"
+  },
+  "theme": {
+    "bg": "#060910",
+    "surface": "#0d1320",
+    "accentCyan": "#06b6d4",
+    "accentBlue": "#3b82f6",
+    "accentViolet": "#8b5cf6",
+    "accentEmerald": "#10b981",
+    "enableParticles": true,
+    "enableCustomCursor": true
+  },
+  "brand": {
+    "name": "DevShehan",
+    "subtitle": "PORTFOLIO",
+    "logo": "images/profile/icon.jpg",
+    "logoAlt": "Shehan Rajapaksha profile avatar"
+  },
+  "navigation": [
+    { "label": "Home", "href": "#home", "sectionKey": "home" },
+    { "label": "About", "href": "#about", "sectionKey": "about" },
+    { "label": "Projects", "href": "#projects", "sectionKey": "projectsSection" },
+    { "label": "Skills", "href": "#skills", "sectionKey": "skillsSection" },
+    { "label": "Experience", "href": "#experience", "sectionKey": "experienceSection" },
+    { "label": "Education", "href": "#education", "sectionKey": "educationSection" },
+    { "label": "Certifications", "href": "#certifications", "sectionKey": "certificationsSection" },
+    { "label": "Hardware", "href": "#hardware", "sectionKey": "beyondSoftwareSection" },
+    { "label": "Creative", "href": "#creative", "sectionKey": "creativeSection" },
+    { "label": "Contact", "href": "#contact", "sectionKey": "contactSection" }
+  ],
+  "hero": {
+    "badge": "Open for Opportunities",
+    "badgeActive": true,
+    "greeting": "Hi, I'm",
+    "name": "Shehan Rajapaksha",
+    "roles": [
+      "Full Stack Developer",
+      "Embedded & IoT Engineer",
+      "Creative Technologist"
+    ],
+    "summary": "I bridge software engineering, embedded hardware, and visual design — building everything from custom programming languages and web IDEs to ESP32 IoT devices, full-stack web apps, and clean PCB designs.",
+    "primaryCta": {
+      "label": "Explore Projects",
+      "href": "#projects",
+      "icon": "arrow-right"
+    },
+    "secondaryCta": {
+      "label": "Contact Me",
+      "href": "#contact",
+      "icon": "mail"
+    },
+    "showCvButton": true,
+    "cvButtonLabel": "Download CV",
+    "socials": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/devshehan6",
+        "icon": "github",
+        "external": true
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/shehan-rajapaksha-830145264/",
+        "icon": "linkedin",
+        "external": true
+      },
+      {
+        "label": "Email",
+        "url": "mailto:shehan6rajapaksha@gmail.com",
+        "icon": "mail",
+        "external": false
+      }
+    ],
+    "terminal": {
+      "host": "shehan@dev-workstation:~",
+      "comment": "// System Initialized. Loading portfolio.json...",
+      "objectName": "developer",
+      "fields": [
+        { "key": "name", "value": "Shehan Rajapaksha", "type": "string", "tone": "emerald" },
+        { "key": "role", "value": "Developer & IoT Engineer", "type": "string", "tone": "emerald" },
+        { "key": "location", "value": "Kegalle, Sri Lanka", "type": "string", "tone": "emerald" },
+        { "key": "software", "value": ["JS/TS", "Python", "Vue.js", "ASP.NET"], "type": "array", "tone": "cyan" },
+        { "key": "hardware", "value": ["ESP32", "Arduino", "74HC595", "KiCad"], "type": "array", "tone": "violet" },
+        { "key": "status", "value": "Building the Future", "type": "string", "tone": "emerald" }
+      ],
+      "prompt": "shehan@dev:~$",
+      "typingPhrases": [
+        "node tests.js  # 54/54 passed",
+        "esp32-hologram --sync 192.168.1.42",
+        "kicad --export-gerber board.kicad_pcb",
+        "git push origin main"
+      ],
+      "tags": ["Full-Stack", "Embedded IoT", "Compiler Design", "PCB Design"]
+    }
+  },
+  "about": {
+    "enabled": true,
+    "eyebrow": "// Background",
+    "title": "About Shehan Rajapaksha",
+    "headline": "Multi-disciplinary Engineer & Creative Builder",
+    "paragraphs": [
+      "With hands-on experience spanning software engineering, embedded electronics, computer vision, and visual design, I enjoy taking ideas from raw circuits and language specs all the way to polished web interfaces.",
+      "Whether writing a zero-dependency JavaScript compiler, synchronizing ESP32 shift-register LED patterns over Wi-Fi, or designing responsive full-stack platforms, I focus on reliable systems and clean user experiences."
+    ],
+    "specializationsLabel": "Focus Areas & Interests",
+    "specializations": [
+      { "label": "Full-Stack Web", "icon": "code-2", "tone": "cyan" },
+      { "label": "Embedded & IoT", "icon": "cpu", "tone": "emerald" },
+      { "label": "Compiler & DSL Design", "icon": "terminal", "tone": "blue" },
+      { "label": "PCB Design (KiCad)", "icon": "circuit-board", "tone": "violet" },
+      { "label": "Computer Vision & AI", "icon": "brain", "tone": "cyan" },
+      { "label": "Robotics", "icon": "bot", "tone": "blue" },
+      { "label": "UI/UX & Graphic Design", "icon": "layout", "tone": "pink" },
+      { "label": "Photography", "icon": "camera", "tone": "amber" }
+    ],
+    "highlights": [
+      {
+        "metric": "6M",
+        "title": "Full Stack Software",
+        "subtitle": "Commercial engineering internship at Paymedia",
+        "tone": "cyan"
+      },
+      {
+        "metric": "56+",
+        "title": "GitHub Repositories",
+        "subtitle": "Web apps, Python tools, IoT & hardware experiments",
+        "tone": "violet"
+      },
+      {
+        "metric": "2",
+        "title": "AI/ML Stages",
+        "subtitle": "SLIIT AI/ML Engineer Stage 1 & Stage 2 completed",
+        "tone": "blue"
+      },
+      {
+        "metric": "E2E",
+        "title": "Hardware + Software",
+        "subtitle": "From ESP32 firmware & PCBs to live web studios",
+        "tone": "emerald"
+      }
+    ]
+  },
+  "projectsSection": {
+    "enabled": true,
+    "eyebrow": "// Selected Works",
+    "title": "Featured Projects",
+    "subtitle": "Filter by domain or click any project card to inspect full architecture, highlights, and links.",
+    "enableSearch": true,
+    "categories": [
+      { "id": "all", "label": "All Projects" },
+      { "id": "iot", "label": "IoT & Hardware" },
+      { "id": "compiler", "label": "Compilers & Tools" },
+      { "id": "fullstack", "label": "Full-Stack Web" },
+      { "id": "ai", "label": "AI & Vision" },
+      { "id": "community", "label": "Community" }
+    ],
+    "items": [
+      {
+        "id": "nodelang",
+        "title": "NodeLang (V1.0.0)",
+        "subtitle": "Building Automation Node Language, Compiler & Web IDE",
+        "category": "compiler",
+        "featured": true,
+        "status": "Live Web IDE",
+        "statusTone": "emerald",
+        "year": "2026",
+        "image": "images/placeholder.png",
+        "imageAlt": "NodeLang Building Automation Web IDE and Simulator placeholder image",
+        "summary": "A declarative, rule-based building automation programming language with a zero-dependency pure JS compiler, Web IDE, syntax highlighter, and real-time 10ms scan-loop simulator.",
+        "description": "Designed to be written as a clean text DSL and bidirectionally mapped 1:1 to a future Blender/Unreal-style visual node editor. The compiler library (nodelang.js) runs offline as a UMD module in both browser and Node.js, complete with panic-mode error recovery, Levenshtein 'Did you mean?' suggestions, 20 diagnostic codes, round-trip decompilation, and a Draft 2020-12 JSON schema.",
+        "highlights": [
+          "Full compiler pipeline: tokenize -> parse -> AST -> validate -> emitClean / emitJSON / buildTree",
+          "54 / 54 automated self-tests passing in Node.js across syntax, edge/timer logic, round-trip & recovery",
+          "Interactive 10ms scan-loop simulator with ON/OFF & HOLD inputs, virtual LEDs, and live rule status",
+          "Supports MUX inputs (ixM.C), shift-register outputs (oxR.P), direct outputs (o6–o10), RISES/FALLS, FOR timers & LATCH_ON"
+        ],
+        "metrics": [
+          { "label": "Automated Tests", "value": "54 / 54 Passed" },
+          { "label": "Diagnostics", "value": "17 Errors · 3 Warnings" },
+          { "label": "Dependencies", "value": "Zero (Pure JS)" },
+          { "label": "Scan Loop", "value": "10ms Emulated" }
+        ],
+        "tech": ["JavaScript (UMD)", "Compiler Design", "AST / EBNF", "JSON Schema", "HTML/CSS", "Node.js", "ESP32 Automation"],
+        "links": [
+          {
+            "label": "Open Web IDE",
+            "url": "https://next-esp-fire-controller-programmer.vercel.app/",
+            "icon": "external-link",
+            "variant": "primary"
+          }
+        ]
+      },
+      {
+        "id": "esp32-hologram-v2",
+        "title": "ESP32 Hologram Studio V2",
+        "subtitle": "Wi-Fi POV LED Controller & Browser Pattern Studio",
+        "category": "iot",
+        "featured": true,
+        "status": "Live Studio",
+        "statusTone": "cyan",
+        "year": "2026",
+        "image": "images/placeholder.png",
+        "imageAlt": "ESP32 Hologram Studio V2 POV LED controller placeholder image",
+        "summary": "Wi-Fi-controlled Persistence of Vision (POV) LED controller built with an ESP32 and two cascaded 74HC595 shift registers (16 LEDs), paired with a custom pure HTML/CSS/JS studio.",
+        "description": "Once frames are uploaded over local HTTP, the ESP32 stores them in memory and plays animations autonomously on every IR sensor trigger with configurable Start Delay and Frame Delay — even after the browser is closed. Includes a custom 7px bitmap text engine supporting horizontal and 90-degree vertical orientations with flip options.",
+        "highlights": [
+          "ESP32 firmware driving 16 LEDs via 2x cascaded 74HC595 shift registers with IR-triggered playback",
+          "Live LED Hardware Tester to verify individual shift-register outputs before uploading animations",
+          "POV Frame Studio with square-pixel matrix editor, multi-frame pagination & JSON import/export",
+          "Custom 7px bitmap font text generator across 4 directions with automatic row expansion"
+        ],
+        "metrics": [
+          { "label": "Outputs", "value": "16 LEDs (2× 74HC595)" },
+          { "label": "Trigger", "value": "IR Sensor Sync" },
+          { "label": "Text Engine", "value": "7px Bitmap · 4-Way" },
+          { "label": "Frontend", "value": "Pure HTML/CSS/JS" }
+        ],
+        "tech": ["ESP32", "C++ / Arduino", "74HC595", "IR Sensor", "Local HTTP API", "HTML/CSS/JS", "JSON"],
+        "links": [
+          {
+            "label": "Open Studio",
+            "url": "https://devshehan6.github.io/ESP32-HOLOGRAM-V2/",
+            "icon": "external-link",
+            "variant": "primary"
+          },
+          {
+            "label": "Repository",
+            "url": "https://github.com/devshehan6/ESP32-HOLOGRAM-V2/",
+            "icon": "github",
+            "variant": "secondary"
+          }
+        ]
+      },
+      {
+        "id": "signal-tower",
+        "title": "Signal Tower",
+        "subtitle": "RC Car Controller → Arduino → PC Game Controller",
+        "category": "iot",
+        "featured": true,
+        "status": "Open Source",
+        "statusTone": "violet",
+        "year": "2026",
+        "image": "images/placeholder.png",
+        "imageAlt": "Signal Tower RC controller to PC keyboard emulator placeholder image",
+        "summary": "Hardware-software bridge that repurposes an RC car controller as a wireless PC game controller using Arduino USB serial communication and a Python CustomTkinter GUI.",
+        "description": "Reads four digital receiver inputs via Arduino, displays live status on an OLED screen and 4 physical LEDs, and sends input states over USB serial to a dark-themed Windows desktop app that emulates W/A/S/D or Arrow keys and launches your selected game.",
+        "highlights": [
+          "Physical signal tower unit with 4 status LEDs and animated OLED telemetry display",
+          "Python CustomTkinter desktop app with COM port auto-detection and baud rate configuration",
+          "Switchable W/A/S/D or Arrow key mapping with persistent config.json settings",
+          "One-click game executable launcher directly inside the controller GUI"
+        ],
+        "tech": ["Arduino", "Python", "CustomTkinter", "USB Serial", "OLED", "Electronics"],
+        "links": [
+          {
+            "label": "Repository",
+            "url": "https://github.com/devshehan6/RADIO-COM-GAME-CONTROLLER",
+            "icon": "github",
+            "variant": "primary"
+          }
+        ]
+      },
+      {
+        "id": "electrosh",
+        "title": "ELECTROSH",
+        "subtitle": "Electronics Component E-Commerce & Learning Platform",
+        "category": "fullstack",
+        "featured": true,
+        "status": "Live Deployment",
+        "statusTone": "emerald",
+        "year": "2025",
+        "image": "images/projects/electrosh.jpeg",
+        "imageAlt": "Screenshot of ElectroSH electronics component e-commerce web platform",
+        "summary": "A web-based electronics component store and learning hub built for hobbyists and hardware engineers to search, browse, and purchase components online.",
+        "description": "Full-stack e-commerce platform combining a Vue.js frontend deployed on Vercel with an ASP.NET backend architecture. Features product category browsing, live search, account management, cart workflow, and an ElectroSH learning academy concept.",
+        "highlights": [
+          "Responsive category browsing for transistors, regulators, ICs, and hobbyist parts",
+          "Built with Vue.js frontend and ASP.NET REST API backend architecture",
+          "Deployed live on Vercel for public preview and testing"
+        ],
+        "tech": ["Vue.js", "ASP.NET", "REST API", "MySQL", "JavaScript", "Vercel"],
+        "links": [
+          {
+            "label": "Live Demo",
+            "url": "https://electrosh-livid.vercel.app/",
+            "icon": "external-link",
+            "variant": "primary"
+          },
+          {
+            "label": "Repository",
+            "url": "https://github.com/devshehan6/ELECTROSH_Frontend",
+            "icon": "github",
+            "variant": "secondary"
+          }
+        ]
+      },
+      {
+        "id": "camera-whiteboard-controller",
+        "title": "Camera Whiteboard Controller",
+        "subtitle": "Webcam Hand-Gesture Tracking → Arduino Drawing Bot",
+        "category": "ai",
+        "featured": false,
+        "status": "Prototype",
+        "statusTone": "blue",
+        "year": "2026",
+        "image": "images/placeholder.png",
+        "imageAlt": "Camera Whiteboard Controller computer vision project placeholder image",
+        "summary": "Tracks hand gestures with a webcam in Python and streams calibrated motion commands to an Arduino-based dual-stepper and servo whiteboard marker controller.",
+        "description": "Combines computer vision, four-corner camera perspective calibration (calibration.json), configurable serial port mapping, and microcontroller firmware (controller.ino) to translate human hand movements into physical board motion.",
+        "highlights": [
+          "Webcam hand-gesture tracking pipeline written in Python 3.10+",
+          "Four-corner pixel calibration mapping camera coordinates to whiteboard geometry",
+          "Arduino firmware driving two stepper motor drivers and an optional pen-lift servo"
+        ],
+        "tech": ["Python", "Computer Vision", "Arduino", "Stepper Motors", "Servo", "Serial"],
+        "links": [
+          {
+            "label": "Repository",
+            "url": "https://github.com/devshehan6/CAMERA-USING-CONTROLE-WHITEBOARD-MARKER",
+            "icon": "github",
+            "variant": "primary"
+          }
+        ]
+      },
+      {
+        "id": "ocean-lanka-msds",
+        "title": "Ocean Lanka MSDS System",
+        "subtitle": "Industrial Chemical Safety Data Sheet Portal",
+        "category": "fullstack",
+        "featured": false,
+        "status": "GitHub Repo",
+        "statusTone": "cyan",
+        "year": "2024",
+        "image": "images/placeholder.png",
+        "imageAlt": "Ocean Lanka MSDS Database system placeholder image",
+        "summary": "Full-stack Material Safety Data Sheet (MSDS) management application combining a Vue.js web client with a C# / .NET backend for structured safety documentation.",
+        "description": "Built out of real industrial safety operations experience to make looking up and managing chemical Material Safety Data Sheets faster and more reliable than static paper binders.",
+        "highlights": [
+          "Clean separation between Vue.js frontend and C# / ASP.NET backend API",
+          "Designed around real factory chemical safety and compliance workflows"
+        ],
+        "tech": ["Vue.js", "C#", "ASP.NET", "REST API", "Industrial Safety"],
+        "links": [
+          {
+            "label": "Frontend Repo",
+            "url": "https://github.com/devshehan6/OCEAN-LANKA-MSDS-FRONTEND",
+            "icon": "github",
+            "variant": "primary"
+          },
+          {
+            "label": "Backend Repo",
+            "url": "https://github.com/devshehan6/OCEAN-LANKA-MSDS-BACKEND",
+            "icon": "github",
+            "variant": "secondary"
+          }
+        ]
+      },
+      {
+        "id": "rsa-secure-messaging",
+        "title": "RSA Secure Messaging CLI",
+        "subtitle": "End-to-End Encrypted Messaging Utility in Python",
+        "category": "compiler",
+        "featured": false,
+        "status": "Open Source",
+        "statusTone": "violet",
+        "year": "2024",
+        "image": "images/placeholder.png",
+        "imageAlt": "RSA Secure Messaging Python project placeholder image",
+        "summary": "A Python command-line utility demonstrating asymmetric RSA key-pair generation, message encryption/decryption, and encrypted file exchange.",
+        "description": "Provides a straightforward interface for generating public/private RSA key pairs, encrypting messages with a recipient's public key, saving ciphertext safely to disk, and decrypting incoming messages with comprehensive error handling.",
+        "highlights": [
+          "Public and private RSA key-pair generation workflow",
+          "Encrypted message file export and secure decryption reader",
+          "Graceful exception handling for invalid keys and corrupted inputs"
+        ],
+        "tech": ["Python", "RSA Cryptography", "CLI", "File I/O"],
+        "links": [
+          {
+            "label": "Repository",
+            "url": "https://github.com/devshehan6/end-to-endcription-python",
+            "icon": "github",
+            "variant": "primary"
+          }
+        ]
+      },
+      {
+        "id": "whatsapp-ict-channel",
+        "title": "Knowledge for ICT Lovers",
+        "subtitle": "Digital Electronics & ICT Learning Channel",
+        "category": "community",
+        "featured": false,
+        "status": "Active Community",
+        "statusTone": "emerald",
+        "year": "2025",
+        "image": "images/placeholder.png",
+        "imageAlt": "Knowledge for ICT Lovers WhatsApp channel placeholder image",
+        "summary": "An educational WhatsApp channel sharing practical digital electronics, ICT concepts, programming tips, and interactive practice questions.",
+        "description": "Created to help fellow students and electronics enthusiasts learn digital logic, microcontrollers, ICT theory, and coding fundamentals in bite-sized posts and quizzes.",
+        "highlights": [
+          "Covers digital electronics, ICT fundamentals, and programming topics",
+          "Includes practice questions and quick visual reference notes"
+        ],
+        "tech": ["WhatsApp Channel", "Digital Electronics", "ICT Education", "Community"],
+        "links": [
+          {
+            "label": "Join Channel",
+            "url": "https://whatsapp.com/channel/0029Vb6JvKv90x2wzDQw5Z3G",
+            "icon": "external-link",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "skillsSection": {
+    "enabled": true,
+    "eyebrow": "// Competencies",
+    "title": "Skills & Technical Toolkit",
+    "subtitle": "Core technologies across software engineering, embedded hardware, AI/ML, and creative media.",
+    "groups": [
+      {
+        "title": "Programming & Web",
+        "icon": "code-2",
+        "tone": "cyan",
+        "skills": ["JavaScript (ES6+)", "TypeScript", "Python", "C / C++", "HTML5 / CSS3", "Vue.js", "ASP.NET (C#)", "MySQL", "REST APIs", "Git / GitHub"]
+      },
+      {
+        "title": "Electronics & Embedded",
+        "icon": "cpu",
+        "tone": "violet",
+        "skills": ["ESP32", "Arduino", "MicroPython", "74HC595 Shift Registers", "IoT Systems", "Circuit Design", "KiCad 9.0", "GMWIN 4", "Robotics"]
+      },
+      {
+        "title": "AI, Vision & Data",
+        "icon": "brain",
+        "tone": "blue",
+        "skills": ["AI/ML Engineering (SLIIT)", "Computer Vision", "Python Data Science", "OpenCV Basics", "ML Fundamentals"]
+      },
+      {
+        "title": "Design & Creative",
+        "icon": "palette",
+        "tone": "pink",
+        "skills": ["Adobe Photoshop", "Premiere Pro", "Draw.io", "OBS Studio", "Photography", "UI/UX Prototyping"]
+      },
+      {
+        "title": "Systems, CCTV & Safety",
+        "icon": "shield-check",
+        "tone": "emerald",
+        "wide": true,
+        "skills": ["Linux Basics", "Networking Fundamentals", "CCTV Installation", "Industrial Safety Management", "Microsoft Office"]
+      }
+    ],
+    "ecosystemTitle": "Technology Ecosystem Integration",
+    "ecosystem": [
+      { "label": "Frontend Stack", "flow": "HTML5 → CSS3 → JS → Vue.js", "tone": "cyan" },
+      { "label": "Backend & Data", "flow": "ASP.NET → REST API → MySQL", "tone": "blue" },
+      { "label": "Embedded & IoT", "flow": "ESP32 → 74HC595 → Web UI", "tone": "violet" },
+      { "label": "EDA & Creative", "flow": "KiCad 9.0 → Draw.io → Photoshop", "tone": "pink" }
+    ]
+  },
+  "experienceSection": {
+    "enabled": true,
+    "eyebrow": "// Career History",
+    "title": "Professional Experience",
+    "subtitle": "Commercial software engineering, industrial safety operations, and hands-on teamwork.",
+    "items": [
+      {
+        "role": "Production Operator & Delivery",
+        "company": "Seena Chemicals",
+        "period": "Dec 2025 – Present (Temporary)",
+        "location": "Hingula, Ganethanna",
+        "tone": "amber",
+        "summary": "Supporting day-to-day production cycles and regional delivery logistics while pursuing electronics studies and building software/IoT projects."
+      },
+      {
+        "role": "Safety Officer",
+        "company": "Ocean Lanka (PVT) LTD",
+        "period": "Jul 2024 – Dec 2025 (1 yr 5 mos)",
+        "location": "Block B, Biyagama Export Processing Zone, Biyagama",
+        "tone": "blue",
+        "summary": "Managed industrial safety standards, hazard mitigation, safety compliance inspections, and chemical documentation workflows across processing units."
+      },
+      {
+        "role": "Full Stack Intern Software Engineer",
+        "company": "Paymedia (PVT) LTD",
+        "period": "Sep 2023 – Feb 2024 (6 mos)",
+        "location": "No. 210 Havelock Road, Colombo 05",
+        "tone": "violet",
+        "summary": "Gained intensive commercial experience in full-stack web application development, API integration, database design, and enterprise software modules."
+      }
+    ]
+  },
+  "educationSection": {
+    "enabled": true,
+    "eyebrow": "// Academic Journey",
+    "title": "Education & Studies",
+    "subtitle": "Select any card to view detailed examination subjects and results.",
+    "items": [
+      {
+        "id": "nvq4",
+        "badge": "Following (2 Years)",
+        "badgeTone": "cyan",
+        "title": "NCECP Electronic NVQ Level 4",
+        "institution": "Technical College, Kegalle",
+        "meta": "Index: KE/25/ECC08/1/0009 | Status: In Progress",
+        "summary": "Focused on electronic systems, circuit testing, industrial automation, and embedded devices.",
+        "results": [
+          { "subject": "Trade Theory (Electronics)", "grade": "In Progress", "tone": "pending" },
+          { "subject": "Trade Practical (Electronics)", "grade": "In Progress", "tone": "pending" },
+          { "subject": "Technical Drawing", "grade": "In Progress", "tone": "pending" },
+          { "subject": "Communication Skills", "grade": "In Progress", "tone": "pending" },
+          { "subject": "Engineering Science", "grade": "In Progress", "tone": "pending" },
+          { "subject": "Engineering Mathematics", "grade": "In Progress", "tone": "pending" }
+        ]
+      },
+      {
+        "id": "al",
+        "badge": "2022",
+        "badgeTone": "slate",
+        "title": "G.C.E. Advanced Level",
+        "institution": "Rivisandha Central College, Ussapitiya",
+        "meta": "Year: 2022 (First Sitting) | Index: 3455971",
+        "summary": "Engineering Technology stream — click to inspect subject passes.",
+        "results": [
+          { "subject": "Information & Communication Technology", "grade": "S Pass", "tone": "info" },
+          { "subject": "Engineering Technology", "grade": "W", "tone": "danger" },
+          { "subject": "Science for Technology", "grade": "W", "tone": "danger" }
+        ]
+      },
+      {
+        "id": "ol",
+        "badge": "2019",
+        "badgeTone": "slate",
+        "title": "G.C.E. Ordinary Level",
+        "institution": "KG / Hettimulla Nawa Maha Vidyalaya",
+        "meta": "Year: 2019 (First Sitting) | Index: 93002521",
+        "summary": "Passed the national Ordinary Level examination — click to inspect subject results.",
+        "results": [
+          { "subject": "Information Technology", "grade": "B Pass", "tone": "success" },
+          { "subject": "Mathematics", "grade": "C Pass", "tone": "cyan" },
+          { "subject": "Science", "grade": "C Pass", "tone": "cyan" },
+          { "subject": "Sinhala Language", "grade": "C Pass", "tone": "cyan" },
+          { "subject": "Religion (Buddhism)", "grade": "C Pass", "tone": "cyan" },
+          { "subject": "History", "grade": "S Pass", "tone": "info" },
+          { "subject": "Citizenship Education & Governance", "grade": "S Pass", "tone": "info" },
+          { "subject": "Drama and Theatre", "grade": "S Pass", "tone": "info" },
+          { "subject": "English", "grade": "W", "tone": "danger" }
+        ]
+      }
+    ]
+  },
+  "certificationsSection": {
+    "enabled": true,
+    "eyebrow": "// Qualifications",
+    "title": "Professional Certifications",
+    "items": [
+      {
+        "status": "In Progress",
+        "statusTone": "amber",
+        "title": "ESP32, Arduino & MicroPython IoT Robotics",
+        "issuer": "Future Robotics (PVT) LTD"
+      },
+      {
+        "status": "Completed",
+        "statusTone": "emerald",
+        "title": "AI/ML Engineer — Stage 2",
+        "issuer": "SLIIT"
+      },
+      {
+        "status": "Completed",
+        "statusTone": "emerald",
+        "title": "AI/ML Engineer — Stage 1",
+        "issuer": "SLIIT"
+      },
+      {
+        "status": "Completed",
+        "statusTone": "emerald",
+        "title": "C Programming (3-Month Course)",
+        "issuer": "SITEC, Matara"
+      },
+      {
+        "status": "Completed",
+        "statusTone": "emerald",
+        "title": "NVQ Level 3 Computer Applications Assistant",
+        "issuer": "NITA, Paragammana, Kegalle"
+      },
+      {
+        "status": "Completed",
+        "statusTone": "emerald",
+        "title": "CCTV Camera Installation & Networking",
+        "issuer": "Litechra Academy, Kandy"
+      },
+      {
+        "status": "Completed",
+        "statusTone": "emerald",
+        "title": "Basic Photography Course",
+        "issuer": "Image Art Academy, Kandy"
+      },
+      {
+        "status": "Completed",
+        "statusTone": "emerald",
+        "title": "Foundation in IT and English",
+        "issuer": "Esoft Digital Campus"
+      }
+    ]
+  },
+  "beyondSoftwareSection": {
+    "enabled": true,
+    "eyebrow": "// Hardware Engineering",
+    "title": "Beyond Software",
+    "subtitle": "Where software meets physical hardware.",
+    "description": "I specialize in building smart, connected devices using ESP32, MicroPython, and Arduino. From custom KiCad PCBs and shift-register LED arrays to browser-based IDE simulators, I bridge embedded logic with modern web apps to deliver end-to-end systems.",
+    "hardwareTools": [
+      { "name": "KiCad 9.0", "role": "Schematic & PCB Design", "tone": "violet" },
+      { "name": "ESP32 & Arduino", "role": "IoT & Sensor Firmware", "tone": "cyan" },
+      { "name": "MicroPython", "role": "Embedded Scripting", "tone": "blue" },
+      { "name": "VS Code & Visual Studio", "role": "Web, .NET & Firmware Dev", "tone": "emerald" }
+    ],
+    "creativeToolsTitle": "Production & Content Tools",
+    "creativeTools": [
+      { "name": "Adobe Photoshop", "role": "Photo Editing & Graphics", "tone": "pink" },
+      { "name": "Premiere Pro", "role": "Video Editing & Cuts", "tone": "amber" },
+      { "name": "OBS Studio", "role": "Screen Recording & Streaming", "tone": "cyan" },
+      { "name": "Microsoft Office", "role": "Docs, Slides & Data Management", "tone": "blue" }
+    ]
+  },
+  "githubSection": {
+    "enabled": true,
+    "eyebrow": "// Open Source",
+    "title": "GitHub Contribution Activity",
+    "username": "devshehan6",
+    "profileUrl": "https://github.com/devshehan6",
+    "activityGraphUrl": "https://github-readme-activity-graph.vercel.app/graph?username=devshehan6&theme=tokyo-night&area=true&hide_border=true",
+    "stats": [
+      { "label": "Public Repos", "value": "56" },
+      { "label": "Followers", "value": "21" },
+      { "label": "Focus", "value": "Web · IoT · Python" }
+    ]
+  },
+  "softSkillsSection": {
+    "enabled": true,
+    "eyebrow": "// Work Ethic",
+    "title": "Core Professional Traits",
+    "items": [
+      { "label": "Teamwork", "icon": "users", "tone": "cyan" },
+      { "label": "Organization", "icon": "sliders-horizontal", "tone": "blue" },
+      { "label": "Leadership", "icon": "compass", "tone": "violet" },
+      { "label": "Problem Solving", "icon": "lightbulb", "tone": "amber" },
+      { "label": "Hard Working", "icon": "zap", "tone": "emerald" }
+    ]
+  },
+  "creativeSection": {
+    "enabled": false,
+    "eyebrow": "// Visual & Media",
+    "title": "Creative Lab",
+    "subtitle": "Enable this section by setting creativeSection.enabled to true in data/portfolio.json after adding real images.",
+    "categories": [
+      {
+        "id": "photography",
+        "title": "Photography",
+        "icon": "camera",
+        "tone": "pink",
+        "summary": "Framing moments, lighting composition, and visual storytelling.",
+        "items": [
+          { "type": "image", "url": "images/placeholder.png", "caption": "Portrait & Lighting Composition (Replace in portfolio.json)" },
+          { "type": "image", "url": "images/placeholder.png", "caption": "Landscape & Architectural Framing (Replace in portfolio.json)" }
+        ]
+      },
+      {
+        "id": "graphic",
+        "title": "Graphic Design",
+        "icon": "image",
+        "tone": "violet",
+        "summary": "Photoshop compositions, brand banners, and visual layouts.",
+        "items": [
+          { "type": "image", "url": "images/placeholder.png", "caption": "Photoshop Branding Mockups (Replace in portfolio.json)" },
+          { "type": "image", "url": "images/placeholder.png", "caption": "Digital Event Banner Arts (Replace in portfolio.json)" }
+        ]
+      },
+      {
+        "id": "visual",
+        "title": "Visual UI Design",
+        "icon": "layout",
+        "tone": "cyan",
+        "summary": "Modern dark-theme interfaces and digital component layouts.",
+        "items": [
+          { "type": "image", "url": "images/placeholder.png", "caption": "Web Software UI Dark Theme (Replace in portfolio.json)" }
+        ]
+      },
+      {
+        "id": "video",
+        "title": "Video Editing",
+        "icon": "video",
+        "tone": "amber",
+        "summary": "Premiere Pro timeline editing, cuts, and motion sequences.",
+        "items": [
+          { "type": "image", "url": "images/placeholder.png", "caption": "Premiere Pro Project Preview (Add video URL or image)" }
+        ]
+      }
+    ]
+  },
+  "contactSection": {
+    "enabled": true,
+    "eyebrow": "// Reach Out",
+    "title": "Let's Build Something Meaningful.",
+    "subtitle": "Available for software engineering roles, embedded IoT projects, PCB prototypes, or creative technical collaborations.",
+    "email": "shehan6rajapaksha@gmail.com",
+    "phones": ["+94 77 469 0541", "+94 76 119 6433"],
+    "location": "Kegalle, Sri Lanka",
+    "referencesTitle": "Professional References",
+    "referencesNote": "Detailed referee contacts and recommendations are available upon request (kept private for security).",
+    "formEndpoint": "",
+    "formNote": "Tip: Add a Formspree or Web3Forms endpoint to contactSection.formEndpoint in data/portfolio.json for direct browser submission. Otherwise, this form safely opens your email app."
+  },
+  "cvVersions": [
+    {
+      "title": "Electronics & Software CV (v2.0)",
+      "date": "04 June 2026",
+      "file": "files/cv/2026-06-04 cv shehan rajapaksha.pdf",
+      "sizeLabel": "0.4 MB PDF",
+      "recommended": true,
+      "note": "Latest version — recommended for employers"
+    },
+    {
+      "title": "Archive: After A/L CV (v1.0)",
+      "date": "11 May 2023",
+      "file": "files/cv/2023-05-11 cv shehan rajapaksha.pdf",
+      "sizeLabel": "16.6 MB PDF",
+      "recommended": false,
+      "note": "Large legacy archive PDF"
+    }
+  ],
+  "footer": {
+    "name": "Shehan Rajapaksha",
+    "tagline": "Building ideas through code, hardware, and creativity.",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/devshehan6", "external": true },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/shehan-rajapaksha-830145264/", "external": true },
+      { "label": "Email", "url": "mailto:shehan6rajapaksha@gmail.com", "external": false }
+    ],
+    "dataHint": "Powered by data/portfolio.json",
+    "copyright": "© 2026 Shehan Rajapaksha. All rights reserved."
+  }
+}

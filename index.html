@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Loading...</title>
+  <meta name="description" content="Dynamic JSON-driven developer and hardware engineering portfolio." />
+  <meta name="keywords" content="" />
+  <meta name="author" content="" />
+  <meta name="theme-color" content="#060910" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Portfolio" />
+  <meta property="og:description" content="Dynamic JSON-driven developer and hardware engineering portfolio." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="" />
+  <meta property="og:image" content="images/placeholder.png" />
+
+  <!-- Favicon (updated dynamically from data/portfolio.json) -->
+  <link id="site-favicon" rel="icon" href="images/profile/icon.jpg" type="image/jpeg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Custom Responsive Stylesheet (Zero Play-CDN dependency) -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- Pinned Lucide Icons UMD -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+  <!-- Portfolio Rendering Engine -->
+  <script src="assets/js/app.js" defer></script>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Ambient Canvas & Pointer Cursor -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="brand-link" aria-label="Go to top">
+        <div class="brand-avatar-wrap">
+          <img id="brand-logo" src="images/placeholder.png" alt="Profile avatar" width="40" height="40" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name" id="brand-name">Portfolio</span>
+          <span class="brand-sub" id="brand-sub">LOADING</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" id="desktop-nav" aria-label="Primary navigation"></nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm header-cv-btn" id="header-cv-btn" aria-haspopup="dialog">
+          <i data-lucide="download"></i>
+          <span>CV</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer (Native Modal Dialog for Accessibility & Esc Support) -->
+  <dialog id="mobile-drawer" class="drawer-dialog" closedby="any" aria-label="Mobile navigation menu">
+    <div class="drawer-surface">
+      <div class="drawer-head">
+        <span class="brand-name" id="drawer-brand-name">Portfolio</span>
+        <button type="button" class="icon-btn" id="drawer-close-btn" aria-label="Close navigation menu">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"></nav>
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-primary w-full" id="drawer-cv-btn">
+          <i data-lucide="download"></i>
+          <span>Download CV</span>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Main Content Mount (Populated Entirely from data/portfolio.json) -->
+  <main id="main-content" class="main-shell">
+    <section id="app-loading" class="loading-screen" aria-live="polite">
+      <div class="loading-spinner" aria-hidden="true"></div>
+      <p class="mono-muted">Loading database from <code>data/portfolio.json</code>...</p>
+    </section>
+
+    <section id="app-error" class="container error-screen" hidden aria-live="assertive">
+      <div class="surface-card error-card">
+        <span class="eyebrow">// Data Load Error</span>
+        <h1>Could not load <code>data/portfolio.json</code></h1>
+        <p id="error-message">
+          If you opened <code>index.html</code> directly with <code>file://</code>, browsers block local JSON fetches.
+          Host it on GitHub Pages, or start a quick local server:
+        </p>
+        <pre class="code-box"><code>python -m http.server 8080</code></pre>
+        <div class="error-actions">
+          <button type="button" class="btn btn-primary" id="retry-fetch-btn">Retry Loading</button>
+          <label class="btn btn-outline file-label" for="manual-json-input">
+            Load JSON File Manually
+            <input type="file" id="manual-json-input" accept="application/json,.json" hidden />
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic sections render here -->
+    <div id="portfolio-root" hidden></div>
+  </main>
+
+  <!-- Footer Mount -->
+  <footer class="site-footer" id="site-footer" hidden></footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- NATIVE MODAL 1: PROJECT CASE STUDY -->
+  <dialog id="project-modal" class="modal-dialog modal-lg" closedby="any" aria-labelledby="project-modal-title">
+    <div class="modal-panel">
+      <button type="button" class="icon-btn modal-close" data-close-dialog="project-modal" aria-label="Close project details">
+        <i data-lucide="x"></i>
+      </button>
+      <div id="project-modal-body"></div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE MODAL 2: CV VERSIONS -->
+  <dialog id="cv-modal" class="modal-dialog modal-sm" closedby="any" aria-labelledby="cv-modal-title">
+    <div class="modal-panel">
+      <button type="button" class="icon-btn modal-close" data-close-dialog="cv-modal" aria-label="Close CV dialog">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-header">
+        <span class="eyebrow">// CV Versions</span>
+        <h1 id="cv-modal-title" class="modal-title">Select CV Version</h1>
+        <p class="modal-subtitle">Choose a PDF version to preview or download.</p>
+      </div>
+      <div id="cv-modal-list" class="stack-sm"></div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE MODAL 3: EDUCATION RESULTS -->
+  <dialog id="edu-modal" class="modal-dialog modal-md" closedby="any" aria-labelledby="edu-modal-title">
+    <div class="modal-panel">
+      <button type="button" class="icon-btn modal-close" data-close-dialog="edu-modal" aria-label="Close examination results">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-header">
+        <span id="edu-modal-meta" class="eyebrow"></span>
+        <h1 id="edu-modal-title" class="modal-title">Examination Results</h1>
+        <p id="edu-modal-institution" class="modal-subtitle"></p>
+      </div>
+      <div id="edu-modal-results" class="results-list"></div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE MODAL 4: CREATIVE GALLERY -->
+  <dialog id="creative-modal" class="modal-dialog modal-lg" closedby="any" aria-labelledby="creative-modal-title">
+    <div class="modal-panel">
+      <button type="button" class="icon-btn modal-close" data-close-dialog="creative-modal" aria-label="Close creative showcase">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-header">
+        <span id="creative-modal-eyebrow" class="eyebrow eyebrow-pink"></span>
+        <h1 id="creative-modal-title" class="modal-title">Creative Showcase</h1>
+      </div>
+      <div class="carousel-stage">
+        <div id="carousel-content" class="carousel-content"></div>
+        <button type="button" class="carousel-btn carousel-prev" id="carousel-prev" aria-label="Previous slide">
+          <i data-lucide="chevron-left"></i>
+        </button>
+        <button type="button" class="carousel-btn carousel-next" id="carousel-next" aria-label="Next slide">
+          <i data-lucide="chevron-right"></i>
+        </button>
+      </div>
+      <div id="carousel-dots" class="carousel-dots" role="tablist" aria-label="Gallery slides"></div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE MODAL 5: JSON DATABASE PREVIEW & EXPORT -->
+  <dialog id="db-modal" class="modal-dialog modal-lg" closedby="any" aria-labelledby="db-modal-title">
+    <div class="modal-panel">
+      <button type="button" class="icon-btn modal-close" data-close-dialog="db-modal" aria-label="Close JSON database viewer">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-header">
+        <span class="eyebrow">// Portfolio Database</span>
+        <h1 id="db-modal-title" class="modal-title">data/portfolio.json</h1>
+        <p class="modal-subtitle" id="db-modal-meta">Edit one JSON file to update the entire site automatically.</p>
+      </div>
+      <div class="db-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="db-download-btn">
+          <i data-lucide="download"></i>
+          <span>Download JSON</span>
+        </button>
+        <button type="button" class="btn btn-outline btn-sm" id="db-copy-btn">
+          <i data-lucide="copy"></i>
+          <span>Copy JSON</span>
+        </button>
+        <a href="data/portfolio.schema.json" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+          <i data-lucide="file-code"></i>
+          <span>View Schema</span>
+        </a>
+      </div>
+      <pre class="code-box db-code-preview"><code id="db-json-preview"></code></pre>
+    </div>
+  </dialog>
+
+  <noscript>
+    <div class="noscript-banner">
+      This portfolio renders dynamically from <code>data/portfolio.json</code>. Please enable JavaScript in your browser.
+    </div>
+  </noscript>
+</body>
+
+</html>
